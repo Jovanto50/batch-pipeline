@@ -27,13 +27,12 @@ already excludes that folder.
 
 | Path | What it is |
 | --- | --- |
-| `hello_spark.py` | Smoke test that Spark starts and runs |
 | `spark_session.py` | Shared helper (`SparkManager`) that builds a SparkSession with the Windows fixes |
 | `RawData/` | Raw Olist CSVs (local only, ignored by git) |
 
 ## Roadmap / learning log
 
-- [x] **Step 1: Setup** — conda env, Java, PySpark, first SparkSession
+- [x] **Step 1: Setup** — conda env, Java, PySpark, and `spark_session.py`
 - [x] **Step 2: Dataset** — downloaded the Olist CSVs into `RawData/`
 - [ ] **Step 3: Explore (Extract)** — read the CSVs with Spark, inspect schemas and data quality
 - [ ] **Step 4: Schema design** — design the star schema (facts and dimensions)
