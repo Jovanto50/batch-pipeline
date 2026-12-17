@@ -1,0 +1,25 @@
+# ---- Data (never commit raw or generated data) ----
+RawData/
+data/
+*.csv
+*.parquet
+
+# ---- Spark / Hive leftovers ----
+spark-warehouse/
+metastore_db/
+derby.log
+*.log
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# ---- Editors / OS ----
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
