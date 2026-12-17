@@ -1,10 +1,7 @@
 # Batch Pipeline
 
-A learning project: a **batch ETL pipeline in PySpark** that reads raw CSV files,
+A **batch ETL pipeline in PySpark** that reads raw CSV files,
 cleans them, and loads them into a **star schema** (fact + dimension tables).
-
-I'm a software engineer moving into data engineering, and this repo tracks my
-progress step by step.
 
 ## Dataset
 
@@ -12,25 +9,21 @@ progress step by step.
 from Kaggle (9 CSV files, about 126 MB).
 
 The CSVs are **not** stored in this repo (they are too big for git, and data
-doesn't belong in source control). To run the project, download them from Kaggle
-and put them in a folder called `RawData/` in the project root. `.gitignore`
-already excludes that folder.
+doesn't belong in source control). 
 
 ## Tech stack
-
 - Python 3.11 (conda env `spark`)
 - PySpark
 - OpenJDK 17
 - Windows + Anaconda Prompt
 
 ## Project layout
-
 | Path | What it is |
 | --- | --- |
 | `spark_session.py` | Shared helper (`SparkManager`) that builds a SparkSession with the Windows fixes |
 | `RawData/` | Raw Olist CSVs (local only, ignored by git) |
 
-## Roadmap / learning log
+## Roadmap
 
 - [x] **Step 1: Setup** — conda env, Java, PySpark, and `spark_session.py`
 - [x] **Step 2: Dataset** — downloaded the Olist CSVs into `RawData/`
